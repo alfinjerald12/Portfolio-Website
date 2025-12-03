@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | AlfinJerald</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <canvas id="particle-canvas"></canvas>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text" >Personal Portfolio</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#internships" class="nav-link">Internships</a></li>
+                <li><a href="#sports" class="nav-link">Sports</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">
+                    <span class="title-line">Hello, I'm</span>
+                    <span class="title-name">Alfin Jerald A</span>
+                    <span class="title-role">Aspiring Software Developer</span>
+                </h1>
+                <p class="hero-description">
+                    Passionate about creating innovative solutions and bringing ideas to life through code.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-modal-target="about-modal">Learn More</button>
+                    <button class="btn btn-secondary" data-modal-target="contact-modal">Get In Touch</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-cube"></div>
+                <div class="floating-sphere"></div>
+                <div class="floating-pyramid"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Summary Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Executive Summary</h2>
+            <div class="summary-content ">
+                <div class="summary-text slide-in-left">
+                    <p>I am a dedicated and innovative software developer with a passion for creating cutting-edge solutions. With expertise in modern web technologies and a strong foundation in computer science, I bring creativity and technical excellence to every project.</p>
+                    <p>My journey in technology has been driven by curiosity and a desire to solve complex problems. I thrive in collaborative environments and am always eager to learn new technologies and methodologies.</p>
+                </div>
+                <div class="summary-stats slide-in-right">
+                    <div class="stat-item">
+                        <div class="stat-number">1 - 0</div>
+                        <div class="stat-label">Years Experience (Fresher) </div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">4+</div>
+                        <div class="stat-label">Projects With 3 Live Demo</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">10+</div>
+                        <div class="stat-label">Technologies</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Skills & Technologies</h2>
+            <div class="skills-grid ">
+                <div class="skill-category slide-in-left">
+                    <h3></h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="80">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="80">
+                            <span class="skill-name">C++</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="70">
+                            <span class="skill-name">Java</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="60">
+                            <span class="skill-name">Dart</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="skill-category slide-in-right">
+                    <h3></h3>
+                    <div class="skill-items">
+                        <div class="skill-item" data-skill="85">
+                            <span class="skill-name">HTML</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="80">
+                            <span class="skill-name">CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="60">
+                            <span class="skill-name">JavaScript</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item" data-skill="60">
+                            <span class="skill-name">PHP</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Education</h2>
+            <div class="education-timeline">
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Bachelor of technology in Artificial Intelligence and Data Science</h3>
+                        <h4>Peri Institute Of Technology | Chennai | Cgpa - 8.0</h4>
+                        <span class="timeline-date">2022 - 2026</span>
+                        <p>Graduated my undergraduate degree with focus on developing technical expertise and hands-on project experience. Actively involved in academic, technical, and co-curricular activities to grow professionally.</p>
+                    </div>
+                </div>
+                <div class="timeline-item fade-in">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3>Higher Education (12th Grade)</h3>
+                        <h4>Nirmala Matric Higher Secondary School | Chidambaram | Percentage 82%</h4>
+                        <span class="timeline-date">2022</span>
+                        <p>Completed my higher secondary education with a strong academic record and active participation in school activities. Built a solid foundation in core subjects that shaped my analytical and problem-solving skills.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Featured Projects</h2>
+            <div class="projects-grid ">
+                <div class="project-card zoom-in" data-modal-target="project1-modal">
+                    <div class="project-image">
+                        <div class="project-overlay" style="background-image: url(images/e-commerce\ cover.webp);background-repeat: no-repeat;background-size: cover;"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>E-Commerce Platform</h3>
+                        <p>Modern e-commerce platform with User Login and User Feedback System</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card zoom-in" data-modal-target="project2-modal">
+                    <div class="project-image">
+                        <div class="project-overlay" style="background-image: url(images/flappybird.png);background-repeat: no-repeat;background-size: cover;"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Flappy Bird Game</h3>
+                        <p>Simple Mini Game With Neat UI and Responsive Design</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Android Studio</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card zoom-in" data-modal-target="project3-modal">
+                    <div class="project-image">
+                        <div class="project-overlay" style="background-image: url(images/captiongen.jpg);background-size: cover;background-repeat: no-repeat;"></div>
+                    </div>
+                    <div class="project-info">
+                        <h3>Image Caption Generator</h3>
+                        <p>Automatic Image Caption Generator Using Deep Learning</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Pytorch</span>
+                            <span class="tech-tag">CNN</span>
+                            <span class="tech-tag">LSTM</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internships Section -->
+    <section id="internships" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Internships & Workshops</h2>
+            <div class="internships-grid ">
+                <div class="internship-card fade-in">
+                    <div class="internship-header">
+                        <h3>Deloitte (Via Forge)</h3>
+                        <span class="internship-company">Tech Company Inc</span>
+                        <span class="internship-duration">Remote December 2025</span>
+                    </div>
+                    <div class="internship-content">
+                        <p>Completed a Cybersecurity Analyst Job Simulation with hands-on exposure to Identity and Access Management (IAM) fundamentals, IAM strategy assessment</p>
+                        <ul>
+                            <li>Gained hands-on experience in Identity and Access Management (IAM) fundamentals, including user authentication, authorization, and access control concepts</li>
+                            <li>Performed IAM strategy assessment and designed secure access solutions aligned with cybersecurity best practices</li>
+                            <li>Worked on platform integration and security controls, improving understanding of real-world enterprise security environments</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="internship-card fade-in">
+                    <div class="internship-header">
+                        <h3>Workshops</h3>
+                        <span class="internship-company"></span>
+                        <span class="internship-duration"></span>
+                    </div>
+                    <div class="internship-content">
+                        <p></p>
+                        <ul>
+                            <li>Vei Technologies (AI) 5 Days </li>
+                            <p style="margin-left: 22px;">Attended an AI workshop by VEI Technologies covering the fundamentals of Artificial Intelligence, machine learning concepts, and real-world applications</p>
+                            <li>BSNL 1 Day</li>
+                            <p style="margin-left: 22px;">Participated in a BSNL 1-day workshop and learned the basics of telecommunications, networking systems, and industry practices</p>
+                            <li>Futuro Focus (ML) 10 Days</li>
+                            <p style="margin-left: 22px;">Completed a 10 day workshop by Futuro Focus focused on emerging technologies, practical skills development, and industry-oriented training</p>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sports Section -->
+    <section id="sports" class="section">
+        <div class="container">
+            <h2 class="section-title fade-in">Sports & Activities</h2>
+            <div class="sports-content fade-in">
+                <div class="sports-text">
+                    <p>Beyond coding, I'm passionate about sports and physical activities that keep me energized and focused. These activities help me maintain work-life balance and develop teamwork skills.</p>
+                </div>
+                <div class="sports-grid">
+                    <div class="sport-item zoom-in">
+                        <div class="sport-icon">🏃</div>
+                        <h3>Running</h3>
+                        <p>Regular marathon runner, Runner Up in  1000m running</p>
+                    </div>
+                    <div class="sport-item zoom-in">
+                        <div class="sport-icon">👮🏻‍♂️</div>
+                        <h3>Junior Red Cross | JRC</h3>
+                        <p>Active participant in Youth Red Cross programs focused on social service, health awareness, and disaster response</p>
+                    </div>
+                    <div class="sport-item zoom-in">
+                        <div class="sport-icon">👨🏻‍✈️</div>
+                        <h3>Youth Red Cross | YRC</h3>
+                        <p>Active member of Junior Red Cross, contributing to social awareness, health camps, and humanitarian activities</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h3 class="footer-heading">Alfin Jerald A</h3>
+                    <p class="footer-about">A passionate Full Stack Developer dedicated to building modern and responsive web applications</p>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home" class="footer-link">Home</a></li>
+                        <li><a href="#about" class="footer-link">About</a></li>
+                        <li><a href="#skills" class="footer-link">Skills</a></li>
+                        <li><a href="#projects" class="footer-link">Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Contact</h3>
+                    <ul class="footer-links">
+                        <li><a href="mailto:youremail@example.com" class="footer-link"><i class="fas fa-envelope"></i> alfinjerald12@gmail.com</a></li>
+                        <li><a href="#" class="footer-link" data-modal-target=""><i class="fas fa-phone"></i> +91 7904538482</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3 class="footer-heading">Follow Me</h3>
+                    <div class="social-icons">
+                        <a href="https://github.com/alfinjerald12" class="social-icon" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="www.linkedin.com/in/alfin12" class="social-icon" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Alfin Jerald | All rights reserved</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 3D Modals -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>About Me</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <p>I'm a passionate software developer with a love for creating innovative solutions. My journey in technology started with curiosity and has evolved into a career focused on building meaningful applications When I'm not coding, you can find me playing basketball, running marathons, or exploring new technologies. I believe in continuous learning and staying up-to-date with the latest industry trends.</p>
+            </div>
+        </div>
+    </div>
+
+    <div id="contact-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Get In Touch</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <ul class="footer-links" style="list-style: none; padding-left: 0;">
+                    <li><a href="mailto:alfinjerald12@gmail.com" class="footer-link"><i class="fas fa-envelope"></i> alfinjerald12@gmail.com</a></li>
+                    <li><a href="#" class="footer-link"><i class="fas fa-phone"></i>+91 7904538482</a></li>
+                    <li><a href="alfinjeraldresume.pdf" class="footer-link" download><i class="fas fa-file-download"></i> Download Resume</a></li>
+                </ul>
+                <div class="social-icons" style="padding-top: 15px;">
+                    <a href="https://github.com/alfinjerald12" class="social-icon" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/alfin12" class="social-icon" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project1-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>E-Commerce Platform</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="project-details">
+                    <img src="images/e-commerce cover.webp" alt="Project Screenshot" class="project-screenshot">
+                    <div class="project-description">
+                        <p>Developed a responsive fashion designing website using HTML CSS and Java script ensuring cross device compatibility.
+                           Designed Custom UI/UX layouts with modern styling , animations and Interactive elements for better user engagement.</p>
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>User registration and authentication</li>
+                            <li>Product catalog with search and filtering</li>
+                            <li>Shopping cart and checkout process</li>
+                            <li>Journal Section for Branding</li>
+                            <li>User Feedback and Help Support</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://jollyfashions.vercel.app/" target="_blank"  class="btn btn-primary">Live Demo</a>
+                            <a href="https://github.com/alfinjerald12" target="_blank" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project2-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Mini Flappy Bird Game</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="project-details">
+                    <img src="images/flappybird.png" alt="Project Screenshot" class="project-screenshot">
+                    <div class="project-description">
+                        <p>Developed a classic Flappy Bird clone with smooth controls and engaging gameplay mechanics. Implemented obstacle generation, collision detection, and scoring to deliver a polished gaming experience.</p>
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>Tap To Fly Mechanics</li>
+                            <li>Colorful UI and Moving Background</li>
+                            <li>Scoreboard With Live Updates</li>
+                            <li>Highly Reactive Obstacle Model</li>
+                            <li>Mobile-responsive design</li>
+                        </ul>
+                        <div class="project-links">
+                            <a href="https://github.com/alfinjerald12" target="_blank" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="project3-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Automatic Image Caption Generator</h2>
+                <span class="close">&times;</span>
+            </div>
+            <div class="modal-body">
+                <div class="project-details">
+                    <img src="images/captiongen.jpg" alt="Project Screenshot" class="project-screenshot">
+                    <div class="project-description">
+                        <p>Built an AI-powered model that generates meaningful captions from images using deep learning. Integrated CNN and LSTM architectures to produce accurate, context-aware descriptions.</p>
+                        <h3>Key Features:</h3>
+                        <ul>
+                            <li>Produces meaningful Captions for any input image.</li>
+                            <li>Combines CNN for image feature extraction and LSTM.</li>
+                            <li>Generates captions instantly with a clean, user-friendly interface.</li>
+                            <li>Trained on large datasets for improved caption quality.</li>
+                            <li>Responsive design</li>
+                        </ul>
+                        <div class="project-links">
+                             <a href="https://alfinitycaptions.up.railway.app/" target="_blank"  class="btn btn-primary">Live Demo</a>
+                           <a href="https://github.com/alfinjerald12" target="_blank" class="btn btn-secondary">GitHub</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
